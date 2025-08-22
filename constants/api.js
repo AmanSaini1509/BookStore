@@ -1,1 +1,1 @@
-export const API_URL = "http://localhost:3000/api";
+export const API_URL = "https://bookstorebackend-uz3j.onrender.com/api";
